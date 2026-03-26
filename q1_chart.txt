@@ -1,0 +1,87 @@
+
+============================================================
+CHART for: time flies like an arrow
+============================================================
+  Sentence: 0:time 1:flies 2:like 3:an 4:arrow
+  Chart has 6 columns (0 to 5)
+
+  === Column 0 (before 'time') ===
+    [ROOT → · S, 0, 0]  w=-0.0000
+    [S → · NP VP, 0, 0]  w=-0.0000
+    [NP → · N N, 0, 0]  w=2.0000
+    [NP → · D N, 0, 0]  w=1.3219
+    [NP → · N, 0, 0]  w=1.5146
+    [N → · time, 0, 0]  w=1.3219
+    [N → · flies, 0, 0]  w=2.3219
+    [N → · arrow, 0, 0]  w=1.3219
+    [D → · an, 0, 0]  w=-0.0000
+
+  === Column 1 (before 'flies') ===
+    [N → time ·, 0, 1]  w=1.3219 ✓
+    [NP → N · N, 0, 1]  w=3.3219
+    [NP → N ·, 0, 1]  w=2.8365 ✓
+    [N → · time, 1, 1]  w=1.3219
+    [N → · flies, 1, 1]  w=2.3219
+    [N → · arrow, 1, 1]  w=1.3219
+    [S → NP · VP, 0, 1]  w=2.8365
+    [VP → · V NP, 1, 1]  w=0.7370
+    [VP → · V ADVP, 1, 1]  w=1.3219
+    [V → · flies, 1, 1]  w=1.0000
+    [V → · like, 1, 1]  w=1.0000
+
+  === Column 2 (before 'like') ===
+    [N → flies ·, 1, 2]  w=2.3219 ✓
+    [V → flies ·, 1, 2]  w=1.0000 ✓
+    [NP → N N ·, 0, 2]  w=5.6439 ✓
+    [VP → V · NP, 1, 2]  w=1.7370
+    [VP → V · ADVP, 1, 2]  w=2.3219
+    [S → NP · VP, 0, 2]  w=5.6439
+    [NP → · N N, 2, 2]  w=2.0000
+    [NP → · D N, 2, 2]  w=1.3219
+    [NP → · N, 2, 2]  w=1.5146
+    [ADVP → · ADV NP, 2, 2]  w=-0.0000
+    [VP → · V NP, 2, 2]  w=0.7370
+    [VP → · V ADVP, 2, 2]  w=1.3219
+    [N → · time, 2, 2]  w=1.3219
+    [N → · flies, 2, 2]  w=2.3219
+    [N → · arrow, 2, 2]  w=1.3219
+    [D → · an, 2, 2]  w=-0.0000
+    [ADV → · like, 2, 2]  w=-0.0000
+    [V → · flies, 2, 2]  w=1.0000
+    [V → · like, 2, 2]  w=1.0000
+
+  === Column 3 (before 'an') ===
+    [ADV → like ·, 2, 3]  w=-0.0000 ✓
+    [V → like ·, 2, 3]  w=1.0000 ✓
+    [ADVP → ADV · NP, 2, 3]  w=-0.0000
+    [VP → V · NP, 2, 3]  w=1.7370
+    [VP → V · ADVP, 2, 3]  w=2.3219
+    [NP → · N N, 3, 3]  w=2.0000
+    [NP → · D N, 3, 3]  w=1.3219
+    [NP → · N, 3, 3]  w=1.5146
+    [ADVP → · ADV NP, 3, 3]  w=-0.0000
+    [N → · time, 3, 3]  w=1.3219
+    [N → · flies, 3, 3]  w=2.3219
+    [N → · arrow, 3, 3]  w=1.3219
+    [D → · an, 3, 3]  w=-0.0000
+    [ADV → · like, 3, 3]  w=-0.0000
+
+  === Column 4 (before 'arrow') ===
+    [D → an ·, 3, 4]  w=-0.0000 ✓
+    [NP → D · N, 3, 4]  w=1.3219
+    [N → · time, 4, 4]  w=1.3219
+    [N → · flies, 4, 4]  w=2.3219
+    [N → · arrow, 4, 4]  w=1.3219
+
+  === Column 5 (end) ===
+    [N → arrow ·, 4, 5]  w=1.3219 ✓
+    [NP → D N ·, 3, 5]  w=2.6439 ✓
+    [ADVP → ADV NP ·, 2, 5]  w=2.6439 ✓
+    [VP → V NP ·, 2, 5]  w=4.3808 ✓
+    [VP → V ADVP ·, 1, 5]  w=4.9658 ✓
+    [S → NP VP ·, 0, 5]  w=7.8023 ✓
+    [ROOT → S ·, 0, 5]  w=7.8023 ✓
+
+(ROOT (S (NP (N time)) (VP (V flies) (ADVP (ADV like) (NP (D an) (N arrow))))))
+(ROOT [0,5] (S [0,5] (NP [0,1] (N [0,1] time)) (VP [1,5] (V [1,2] flies) (ADVP [2,5] (ADV [2,3] like) (NP [3,5] (D [3,4] an) (N [4,5] arrow))))))
+7.802285552379208

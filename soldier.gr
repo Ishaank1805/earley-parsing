@@ -1,0 +1,14 @@
+1.0	ROOT	S
+1.0	S	NP VP
+0.6	NP	Det N
+0.4	NP	NP PP
+0.6	VP	V NP
+0.4	VP	VP PP
+1.0	PP	P NP
+0.5	Det	the
+0.5	Det	a
+0.4	N	man
+0.3	N	soldier
+0.3	N	gun
+1.0	V	shot
+1.0	P	with
